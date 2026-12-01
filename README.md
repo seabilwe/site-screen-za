@@ -8,7 +8,26 @@ the site should go forward to a detailed study. It then writes the GeoPackage,
 Excel schedule, PDF maps and PowerPoint deck a feasibility team would otherwise
 assemble by hand.
 
-<!-- DEMO-RESULTS -->
+![A4 screening map of demo site C](docs/demo_site_c_map.jpg)
+
+### Demo run
+
+Three hypothetical 3,200 ha sites next to substations in the Northern Cape
+took 28 seconds to screen with every output switched on (QGIS 3.44):
+
+| Rank | Site | Buildable | Fits | PVOUT | Substation | GCCA 2025 connectable | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | B, near Niewehoop | 3,111 ha (98%) | 2,165 MWdc | 2,015 | 400 kV, 0.5 km | 0 MW (supply area Northern Cape) | Review: 16 other EIA applications overlap |
+| 2 | A, near Gamsberg | 3,021 ha (95%) | 2,103 MWdc | 2,070 | 220 kV, 0.8 km | 0 MW (local area Namaqualand) | Review: 44% in a REDZ |
+| 3 | C, near Groeipunt | 3,007 ha (95%) | 2,093 MWdc | 2,077 | 220 kV, at the site | 0 MW (local area Namaqualand) | Review: 34 ha protected area, 8 applications |
+
+There is plenty of good land: a 100 MW plant needs about 144 ha. What stops
+all three sites is the grid. NTCSA's GCCA 2025 leaves 0 MW of connectable
+capacity at the binding limit for each of them, even where the substation itself
+shows headroom (Aggeneis 419 MW, Nieuwehoop 475 MW). That is the same finding
+as [GeoReady](https://github.com/seabilwe/geoready) at province scale, and it
+is why the tool reports the binding level instead of the substation figure.
+
 
 ## What it checks
 
@@ -91,14 +110,14 @@ the Gamsberg, Niewehoop and Groeipunt substations. Screen them from the
 dialog, or headless from the OSGeo4W Shell:
 
 ```bash
-python-qgis scripts/smoke_test.py "C:\path\to\geoready\data\prepared"
+python-qgis-ltr scripts/smoke_test.py "C:\path\to\geoready\data\prepared"   # python-qgis on the latest release
 ```
 
 ## Tests
 
 ```bash
 python -m pytest -q          # rules: setbacks, capacity, status, ranking (no QGIS needed)
-python-qgis scripts/smoke_test.py <data folder>   # full run inside QGIS, headless
+python-qgis-ltr scripts/smoke_test.py <data folder>   # full run inside QGIS, headless
 ```
 
 ## Limits

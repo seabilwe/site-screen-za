@@ -184,8 +184,9 @@ class ScreenSites(QgsProcessingAlgorithm):
             for i, r in enumerate(results):
                 base = os.path.join(maps, f"{r.metrics['rank']:02d}_{outputs.slug(r.name)}")
                 try:
-                    outputs.make_map(r, data.crs, folder, base + ".pdf", base + ".png", basemap)
-                    pngs[r.site_id] = base + ".png"
+                    outputs.make_map(r, data.crs, folder, base + ".pdf", base + ".png", basemap,
+                                     map_png_path=base + "_map.png")
+                    pngs[r.site_id] = base + "_map.png"
                 except Exception as e:  # a map failure must not lose the tables
                     feedback.reportError(f"Map for {r.name} failed: {e}")
                 feedback.setProgress(70 + 25.0 * (i + 1) / len(results))

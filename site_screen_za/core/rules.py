@@ -184,9 +184,8 @@ def key_figures(r):
     if r.get("pvout_mean") is not None:
         lines.append(f"PVOUT {r['pvout_mean']:,.0f} kWh/kWp/yr")
     if r.get("grid_km") is not None:
-        lines.append(
-            f"{r['grid_sub']} ({r['grid_kv']:.0f} kV), {r['grid_km']:.1f} km"
-        )
+        where = "at the site" if r["grid_km"] < 0.05 else f"{r['grid_km']:.1f} km away"
+        lines.append(f"{r['grid_sub']} ({r['grid_kv']:.0f} kV), {where}")
     if r.get("gcca_limit_mw") is not None:
         lines.append(f"Connectable under GCCA 2025: {r['gcca_limit_mw']:,.0f} MW "
                      f"(set by {r['gcca_binding']})")
