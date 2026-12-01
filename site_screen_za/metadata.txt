@@ -1,0 +1,16 @@
+[general]
+name=SITE-SCREEN ZA
+qgisMinimumVersion=3.34
+description=One-click screening of candidate solar PV sites in the Northern Cape, South Africa: constraints, buildable land, capacity, grid and a Proceed/Review/Stop status, with GeoPackage, Excel, PDF map and PowerPoint outputs.
+about=Runs from the Processing Toolbox on one site or a whole layer of sites. Uses the RE-SITE ZA / GeoReady prepared data (WDPA, SANLC 2022, CSIR REDZ, DFFE REEA, NTCSA GCCA 2025, Global Solar Atlas, Copernicus DEM, OpenStreetMap). Screening only: not a substitute for specialist studies.
+version=0.1.0
+author=Seabilwe Tilodi
+email=seabilwetilodi@gmail.com
+homepage=https://github.com/seabilwe/site-screen-za
+repository=https://github.com/seabilwe/site-screen-za
+tracker=https://github.com/seabilwe/site-screen-za/issues
+category=Analysis
+icon=icon.svg
+tags=solar, renewable energy, site selection, screening, South Africa, processing
+experimental=True
+hasProcessingProvider=yes
