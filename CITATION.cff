@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and keep the licence notice."
+type: software
+title: "SITE-SCREEN ZA: solar PV site screening toolbox for QGIS"
+abstract: "QGIS Processing toolbox that screens candidate solar PV sites in the Northern Cape in one run and writes GeoPackage, Excel, PDF maps and PowerPoint outputs."
+authors:
+  - family-names: Tilodi
+    given-names: "Seabilwe P. L."
+version: "0.1.0"
+date-released: "2026-12-01"
+license: GPL-2.0-or-later
+repository-code: "https://github.com/seabilwe/site-screen-za"
+url: "https://seabilwe.github.io/models-site-screening.html"
+keywords: [QGIS, PyQGIS, solar, renewable energy, site selection, South Africa]

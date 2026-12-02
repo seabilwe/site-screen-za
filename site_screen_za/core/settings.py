@@ -81,3 +81,8 @@ CREDITS = (
     "NTCSA GCCA 2025, Global Solar Atlas (World Bank/Solargis), Copernicus DEM, "
     "OpenStreetMap contributors. Imagery: Esri, Maxar, Earthstar Geographics."
 )
+
+CITATION = (
+    "Tilodi, S.P.L. (2026). SITE-SCREEN ZA: solar PV site screening toolbox for QGIS "
+    f"(Version {VERSION}) [Computer software]. https://github.com/seabilwe/site-screen-za"
+)

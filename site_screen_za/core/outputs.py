@@ -207,6 +207,7 @@ def _assumption_rows(params, provenance):
                  ", ".join(f">={kv} kV: {m} m" for kv, m in S.POWERLINE_HALF_WIDTH_BY_KV)))
     rows.append(("area_attribution_order", " > ".join(S.REASON_LABEL[k] for k in S.REASON_KEYS)))
     rows += [(k, str(v)) for k, v in provenance.items()]
+    rows.append(("cite_as", S.CITATION))
     return rows
 
 

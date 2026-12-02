@@ -133,6 +133,14 @@ python-qgis-ltr scripts/smoke_test.py <data folder>   # full run inside QGIS, he
   estimate letter or budget quote confirms a connection.
 * Setbacks are typical values, not the registered servitudes on a title deed.
 
+## How to cite
+
+If you use this work in a report, paper, presentation or another tool, please cite it:
+
+> Tilodi, S.P.L. (2026). *SITE-SCREEN ZA: solar PV site screening toolbox for QGIS* (Version 0.1.0) [Computer software]. https://github.com/seabilwe/site-screen-za
+
+GitHub's **Cite this repository** button (from `CITATION.cff`) gives the same citation in APA and BibTeX. Keep the licence and copyright notice in any copy or adaptation. Maps and figures on [seabilwe.github.io](https://seabilwe.github.io) follow the [site's usage terms](https://seabilwe.github.io/license.html).
+
 ## Credits
 
 Built by Seabilwe Tilodi. Data: WDPA (UNEP-WCMC & IUCN), DFFE SANLC 2022 and
