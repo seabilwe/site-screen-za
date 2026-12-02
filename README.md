@@ -2,7 +2,7 @@
 
 A QGIS Processing toolbox that screens candidate solar PV sites in the
 Northern Cape, South Africa, in one run. Give it one farm boundary or a layer
-of fifty. For each site it works out how much land is buildable, where the
+of fifty. For each site, it works out how much land is buildable, where the
 constraints are, how much capacity fits, what the grid can take, and whether
 the site should go forward to a detailed study. It then writes the GeoPackage,
 Excel schedule, PDF maps and PowerPoint deck a feasibility team would otherwise
@@ -46,7 +46,7 @@ excluded total:
 | 7 | Towns | 1,000 m from a town point | visual, glare and noise buffer |
 | 8 | Fragments | buildable patches under 20 ha dropped | too small for a block layout |
 
-Every value can be changed in the dialog.
+You can change every value in the dialogue.
 
 Each site is then measured:
 
@@ -62,7 +62,7 @@ Each site is then measured:
 
 | Status | Rule |
 |---|---|
-| **Proceed** | the target project fits, the grid capacity is listed and enough, nothing to flag |
+| **Proceed** | the target project fits, the grid capacity is listed and sufficient, nothing to flag |
 | **Review** | a viable project fits but at least one point needs checking: grid capacity, distance to grid, PVOUT, protected area overlap, competing applications, outside a REDZ |
 | **Stop** | not even a minimum (20 MW) project fits on the buildable land |
 
@@ -107,7 +107,7 @@ licences forbid redistribution (WDPA).
 
 `demo/demo_sites.geojson` holds three **hypothetical** site boundaries near
 the Gamsberg, Niewehoop and Groeipunt substations. Screen them from the
-dialog, or headless from the OSGeo4W Shell:
+dialogue, or headless from the OSGeo4W Shell:
 
 ```bash
 python-qgis-ltr scripts/smoke_test.py "C:\path\to\geoready\data\prepared"   # python-qgis on the latest release
@@ -140,4 +140,4 @@ REEA, CSIR REDZ, NTCSA GCCA 2025, Global Solar Atlas 2.0 (World Bank Group /
 Solargis), Copernicus DEM GLO-90, OpenStreetMap contributors. Imagery on the
 maps: Esri, Maxar, Earthstar Geographics.
 
-Licence: GPL-2.0-or-later, as QGIS plugins require.
+Licence: GPL-2.0-or-later, as required by QGIS plugins.
